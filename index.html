@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DK Coaching Classes | New Sangavi, Pune</title>
+    <meta name="description" content="Premium coaching classes in New Sangavi, Pune for SSC, HSC, Science, and Commerce.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1E3A8A', // Dark Navy
+                        secondary: '#3B82F6', // Blue
+                        accent: '#F59E0B', // Soft Orange/Yellow
+                        light: '#F8FAFC',
+                        dark: '#0F172A',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <style>
+        body { font-family: 'Poppins', sans-serif; overflow-x: hidden; }
+        
+        /* Glassmorphism */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+        }
+        
+        /* Blob Animation */
+        .blob-shape {
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            animation: morph 8s ease-in-out infinite;
+        }
+        @keyframes morph {
+            0%, 100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+            34% { border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%; }
+            67% { border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%; }
+        }
+
+        /* Navbar Scroll */
+        .nav-scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Scroll Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1) translateY(-5px);
+            background-color: #128C7E;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Gradients */
+        .hero-bg {
+            background: radial-gradient(circle at top left, #EFF6FF 0%, #FFFFFF 100%);
+            position: relative;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: -10%;
+            right: -5%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, rgba(255,255,255,0) 70%);
+            border-radius: 50%;
+            z-index: 0;
+        }
+        
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, #1E3A8A, #3B82F6);
+        }
+
+        /* Custom Hover Effects */
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Mobile Menu */
+        #mobile-menu {
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        #mobile-menu.open {
+            max-height: 400px;
+            opacity: 1;
+        }
+
+        /* FAQ Accordion */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+    </style>
+  <script data-arena-recording="true">(function(){
+"use strict";
+var SK="__arena_rec",RRWEB_CDN="https://cdn.jsdelivr.net/npm/rrweb@2.0.0-alpha.4/dist/rrweb.min.js";
+var MAX_RECORDING_MS=600000,MAX_RRWEB_EVENTS=30000,MAX_INTERACTIONS=5000,MAX_CURSOR_POINTS=10000,recStopped=false;
+var stored=null;try{var raw=sessionStorage.getItem(SK);if(raw)stored=JSON.parse(raw);}catch(ex){}
+var meta=stored?stored.m||null:null,rrwebEvents=stored?stored.r||[]:[],rrwebStarted=false,startTime=stored?stored.st||Date.now():Date.now();
+var interactions=stored?stored.i||[]:[],cursorPath=stored?stored.c||[]:[],lastCursorSample=0,lastScrollSample=0;
+var pageHeight=document.documentElement.scrollHeight;
+var viewport={width:window.innerWidth,height:window.innerHeight};
+function isCapped(){if(recStopped)return true;if(Date.now()-startTime>=MAX_RECORDING_MS){recStopped=true;return true;}return false;}
+function persist(){try{var d=JSON.stringify({r:rrwebEvents,i:interactions,c:cursorPath,m:meta,st:startTime});sessionStorage.setItem(SK,d);}catch(ex){rrwebEvents=rrwebEvents.slice(Math.floor(rrwebEvents.length/2));try{sessionStorage.setItem(SK,JSON.stringify({r:rrwebEvents,i:interactions,c:cursorPath,m:meta,st:startTime}));}catch(ex2){}}}
+setInterval(persist,5000);
+window.addEventListener("resize",function(){viewport={width:window.innerWidth,height:window.innerHeight};pageHeight=document.documentElement.scrollHeight;});
+document.addEventListener("click",function(e){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;var el=e.target;var tag=el.tagName?el.tagName.toLowerCase():"";var text=(el.textContent||"").trim().substring(0,80);var classes=el.className&&typeof el.className==="string"?el.className.substring(0,120):"";interactions.push({type:"click",t:Date.now()-startTime,x:Math.round(e.clientX),y:Math.round(e.clientY),element:{tag:tag,text:text,classes:classes}});},true);
+window.addEventListener("scroll",function(){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;var now=Date.now();if(now-lastScrollSample<200)return;lastScrollSample=now;var scrollY=Math.round(window.scrollY||window.pageYOffset||0);var depthPct=pageHeight>viewport.height?Math.min(100,Math.round(((scrollY+viewport.height)/pageHeight)*100)):100;interactions.push({type:"scroll",t:now-startTime,y:scrollY,depth_pct:depthPct});},{passive:true});
+document.addEventListener("mousemove",function(e){if(isCapped()||cursorPath.length>=MAX_CURSOR_POINTS)return;var now=Date.now();if(now-lastCursorSample<250)return;lastCursorSample=now;cursorPath.push([Math.round(e.clientX),Math.round(e.clientY),now-startTime]);},{passive:true});
+document.addEventListener("keydown",function(e){if(isCapped()||interactions.length>=MAX_INTERACTIONS)return;if(e.target&&(e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA"))return;interactions.push({type:"keydown",t:Date.now()-startTime,key:e.key});},true);
+function buildAnalytics(){if(!meta)return null;var ph=document.documentElement.scrollHeight;var maxScroll=0,clickElements={},firstClick=null,firstScroll=null,totalDistance=0;for(var i=0;i<interactions.length;i++){var ev=interactions[i];if(ev.type==="scroll"){if(ev.depth_pct>maxScroll)maxScroll=ev.depth_pct;if(!firstScroll)firstScroll=ev.t;}if(ev.type==="click"){if(!firstClick)firstClick=ev.t;var key=ev.element.tag+":"+ev.element.text.substring(0,30);clickElements[key]=true;}}for(var j=1;j<cursorPath.length;j++){var dx=cursorPath[j][0]-cursorPath[j-1][0];var dy=cursorPath[j][1]-cursorPath[j-1][1];totalDistance+=Math.sqrt(dx*dx+dy*dy);}var duration=Date.now()-startTime;var clickHeatmap=[];for(var k=0;k<interactions.length;k++){if(interactions[k].type==="click")clickHeatmap.push([interactions[k].x,interactions[k].y]);}return{generation_id:meta.generationId,tournament_id:meta.tournamentId,started_at:new Date(startTime).toISOString(),ended_at:new Date().toISOString(),duration_ms:duration,viewport:viewport,page_height:ph,interactions:interactions,cursor_path:cursorPath,click_heatmap:clickHeatmap,summary:{total_clicks:clickHeatmap.length,total_scrolls:interactions.filter(function(e){return e.type==="scroll";}).length,max_scroll_depth_pct:maxScroll,unique_elements_clicked:Object.keys(clickElements).length,time_to_first_click_ms:firstClick,time_to_first_scroll_ms:firstScroll,cursor_distance_px:Math.round(totalDistance),active_time_ms:duration}};}
+function loadRrweb(){if(rrwebStarted)return;rrwebStarted=true;var s=document.createElement("script");s.src=RRWEB_CDN;s.onload=function(){var rec=(window.rrweb&&window.rrweb.record)||window.rrwebRecord;if(!rec)return;rec({emit:function(event){if(rrwebEvents.length>=MAX_RRWEB_EVENTS||isCapped())return;rrwebEvents.push(event);}});};s.onerror=function(){};document.head.appendChild(s);}
+window.addEventListener("message",function(e){if(!e.data||typeof e.data.type!=="string")return;if(e.data.type==="arena:init"){if(!meta)startTime=Date.now();meta={generationId:e.data.generationId||e.data.modelId,tournamentId:e.data.tournamentId};persist();loadRrweb();if(e.source)e.source.postMessage({type:"arena:init-ack",generationId:meta.generationId},"*");}if(e.data.type==="arena:flush"){var resp={type:"arena:recording-data",generationId:meta?meta.generationId:null,rrwebEvents:rrwebEvents,analytics:buildAnalytics()};try{sessionStorage.removeItem(SK);}catch(ex){}if(e.source)e.source.postMessage(resp,"*");}});
+loadRrweb();
+})();</script>
+  <script data-arena-views="true">(function(){var isTop=false;try{isTop=window.self===window.top;}catch(e){}if(!isTop)return;window.__ARENA_META={generationId:"gemini-3-pro-preview",tournamentId:"8840797b-552a-42e5-a687-6e25595ec976"};var payload={tournamentId:"8840797b-552a-42e5-a687-6e25595ec976",modelId:"gemini-3-pro-preview"};try{var r=document.referrer;if(r){var u=new URL(r);payload.referrerDomain=u.hostname;}}catch(e){}try{var vid=null;try{vid=localStorage.getItem('arena_vid');}catch(e){}if(!vid){vid=typeof crypto!=="undefined"&&crypto.randomUUID?crypto.randomUUID():(Date.now().toString(36)+Math.random().toString(36).slice(2)).slice(0,32);try{localStorage.setItem('arena_vid',vid);}catch(e){}}if(vid)payload.viewerId=vid;}catch(e){}try{fetch("https://www.designarena.ai/api/agon/page-views",{"method":"POST","headers":{"Content-Type":"application/json"},"body":JSON.stringify(payload),"keepalive":true});}catch(e){}})();</script>
+</head>
+<body class="text-gray-700 antialiased bg-light">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold text-primary flex items-center gap-2">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white shadow-lg">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <span class="tracking-tight">DK <span class="text-secondary">Classes</span></span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-gray-600 hover:text-secondary font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-secondary font-medium transition-colors">About</a>
+                    <a href="#courses" class="text-gray-600 hover:text-secondary font-medium transition-colors">Courses</a>
+                    <a href="#results" class="text-gray-600 hover:text-secondary font-medium transition-colors">Results</a>
+                    <a href="#faculty" class="text-gray-600 hover:text-secondary font-medium transition-colors">Faculty</a>
+                    <a href="#contact" class="text-gray-600 hover:text-secondary font-medium transition-colors">Contact</a>
+                    <a href="#contact" class="bg-primary hover:bg-secondary text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                        Enroll Now
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#home" class="block px-3 py-2 text-gray-800 font-medium hover:bg-blue-50 rounded-md">Home</a>
+                <a href="#about" class="block px-3 py-2 text-gray-800 font-medium hover:bg-blue-50 rounded-md">About</a>
+                <a href="#courses" class="block px-3 py-2 text-gray-800 font-medium hover:bg-blue-50 rounded-md">Courses</a>
+                <a href="#results" class="block px-3 py-2 text-gray-800 font-medium hover:bg-blue-50 rounded-md">Results</a>
+                <a href="#faculty" class="block px-3 py-2 text-gray-800 font-medium hover:bg-blue-50 rounded-md">Faculty</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-800 font-medium hover:bg-blue-50 rounded-md">Contact</a>
+                <a href="#contact" class="block w-full text-center mt-4 bg-primary text-white px-6 py-3 rounded-full font-medium shadow-md">Enroll Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="reveal">
+                    <div class="inline-block bg-blue-100 text-secondary px-4 py-1.5 rounded-full text-sm font-semibold mb-6 flex items-center gap-2 w-max">
+                        <i class="fas fa-star text-accent"></i> Top Rated Coaching in New Sangavi
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-dark mb-6">
+                        Achieve Your Dreams with <br>
+                        <span class="text-gradient">DK Coaching Classes</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg leading-relaxed">
+                        We believe in excellence over just knowledge. Join the best educational institute in Pune and secure your academic future with expert guidance.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" class="bg-primary hover:bg-secondary text-white px-8 py-3.5 rounded-full font-semibold transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex items-center gap-2">
+                            Book Free Demo <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#courses" class="bg-white text-primary border border-gray-200 hover:border-primary px-8 py-3.5 rounded-full font-semibold transition-all shadow-sm hover:shadow-md flex items-center gap-2">
+                            Explore Courses
+                        </a>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="mt-12 grid grid-cols-3 gap-6 pt-8 border-t border-gray-200">
+                        <div>
+                            <h3 class="text-3xl font-bold text-dark counter" data-target="1000">0</h3><span class="text-2xl font-bold text-accent">+</span>
+                            <p class="text-sm text-gray-500 mt-1">Students Taught</p>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-dark counter" data-target="15">0</h3><span class="text-2xl font-bold text-accent">+</span>
+                            <p class="text-sm text-gray-500 mt-1">Expert Faculty</p>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-dark counter" data-target="100">0</h3><span class="text-2xl font-bold text-accent">%</span>
+                            <p class="text-sm text-gray-500 mt-1">Success Rate</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="relative reveal lg:ml-auto">
+                    <!-- Decorative Elements -->
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-accent/20 rounded-full blur-2xl"></div>
+                    <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-secondary/20 rounded-full blur-2xl"></div>
+                    
+                    <!-- Floating Card 1 -->
+                    <div class="absolute top-10 -left-12 glass-card p-4 rounded-2xl z-20 flex items-center gap-3 animate-bounce" style="animation-duration: 3s;">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+                            <i class="fas fa-check-circle text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-medium">Board Exams</p>
+                            <p class="text-sm font-bold text-dark">95%+ Scorers</p>
+                        </div>
+                    </div>
+
+                    <!-- Floating Card 2 -->
+                    <div class="absolute bottom-20 -right-8 glass-card p-4 rounded-2xl z-20 flex items-center gap-3 animate-bounce" style="animation-duration: 4s; animation-delay: 1s;">
+                        <div class="w-10 h-10 bg-accent/20 rounded-full flex items-center justify-center text-accent">
+                            <i class="fas fa-award text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-medium">Ranked #1</p>
+                            <p class="text-sm font-bold text-dark">In New Sangavi</p>
+                        </div>
+                    </div>
+
+                    <!-- Main Image -->
+                    <div class="relative z-10 w-full max-w-md mx-auto">
+                        <div class="blob-shape bg-gradient-to-tr from-primary to-secondary absolute inset-0 opacity-10 scale-105"></div>
+                        <img src="public/assets/hero-student.jpg" alt="Successful Indian Student" class="rounded-[2rem] shadow-2xl object-cover w-full h-[500px] border-4 border-white relative z-10">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Features -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-sm font-bold text-secondary uppercase tracking-wider mb-2">Why Choose Us</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark mb-4">Areas of Excellence</h3>
+                <p class="text-gray-600">We at DK Coaching Classes provide different areas of involvement to bring your future to the top.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 text-center hover-lift border border-gray-100 reveal">
+                    <div class="w-16 h-16 bg-blue-100 text-secondary rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6 transform rotate-3">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">SSC Coaching</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">Comprehensive preparation for 8th, 9th, and 10th standard state board exams.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-gray-50 rounded-2xl p-8 text-center hover-lift border border-gray-100 reveal" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 bg-orange-100 text-accent rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6 transform -rotate-3">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">11th & 12th Science</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">Expert faculty for Physics, Chemistry, Biology, and Mathematics.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 text-center hover-lift border border-gray-100 reveal" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6 transform rotate-3">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">11th & 12th Commerce</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">Specialized coaching for Accounts, Economics, OCM, and SP.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-gray-50 rounded-2xl p-8 text-center hover-lift border border-gray-100 reveal" style="transition-delay: 300ms;">
+                    <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6 transform -rotate-3">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark mb-3">Competitive Exams</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed">Foundation courses for JEE, NEET, and MHT-CET preparation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Mentorship -->
+    <section id="about" class="py-20 bg-light overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Image -->
+                <div class="relative reveal order-2 lg:order-1">
+                    <div class="absolute inset-0 bg-primary/10 rounded-[3rem] transform -rotate-6 scale-105"></div>
+                    <img src="public/assets/group-study.jpg" alt="Students studying" class="rounded-[3rem] shadow-xl relative z-10 w-full h-[450px] object-cover">
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -right-6 glass-card p-5 rounded-2xl z-20 flex items-center gap-4">
+                        <div class="text-4xl text-accent"><i class="fas fa-user-graduate"></i></div>
+                        <div>
+                            <p class="text-2xl font-bold text-dark">10+ Years</p>
+                            <p class="text-sm text-gray-600">Of Educational Excellence</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="reveal order-1 lg:order-2">
+                    <h2 class="text-sm font-bold text-secondary uppercase tracking-wider mb-2">About Us</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-dark mb-6">We provide best <br><span class="text-primary">1-on-1 Mentorship</span></h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Exams are near? No worry! DK Coaching Classes will prepare you with expert guidance, regular mock tests, and a structured curriculum that will give you a forward push towards your dream career.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Make your future bright. We at DK Classes provide the best mentorship program in New Sangavi, focusing on individual student growth and conceptual clarity.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-gray-700 font-medium">
+                            <i class="fas fa-check-circle text-green-500 text-xl"></i> Personalized Attention
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700 font-medium">
+                            <i class="fas fa-check-circle text-green-500 text-xl"></i> Weekly Test Series
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700 font-medium">
+                            <i class="fas fa-check-circle text-green-500 text-xl"></i> Doubt Clearing Sessions
+                        </li>
+                    </ul>
+
+                    <a href="#contact" class="inline-block bg-primary hover:bg-secondary text-white px-8 py-3.5 rounded-full font-semibold transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        Know More <i class="fas fa-chevron-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-sm font-bold text-secondary uppercase tracking-wider mb-2">Our Programs</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark mb-4">Discover our mastery bundles</h3>
+                <p class="text-gray-600">Choose the right path for your academic success with our expertly designed courses.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Course 1 -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-lg hover-lift reveal relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-accent text-white px-4 py-1 rounded-bl-xl font-medium text-sm">Popular</div>
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-secondary text-2xl mb-6">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-dark mb-2">Secondary (8th to 10th)</h4>
+                    <p class="text-gray-500 text-sm mb-6 pb-6 border-b border-gray-100">State Board Preparation with strong foundation building.</p>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-600"><i class="fas fa-check text-secondary"></i> All Subjects Covered</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600"><i class="fas fa-check text-secondary"></i> Regular Chapter Tests</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600"><i class="fas fa-check text-secondary"></i> Board Exam Strategy</li>
+                    </ul>
+                    <a href="#contact" class="block w-full text-center bg-blue-50 text-secondary hover:bg-secondary hover:text-white py-3 rounded-xl font-semibold transition-colors">Enroll Now</a>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-dark rounded-3xl p-8 shadow-xl hover-lift reveal relative transform md:-translate-y-4" style="transition-delay: 100ms;">
+                    <div class="absolute top-0 right-0 bg-secondary text-white px-4 py-1 rounded-bl-xl font-medium text-sm">Best Value</div>
+                    <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-white text-2xl mb-6">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-2">11th & 12th Science</h4>
+                    <p class="text-gray-400 text-sm mb-6 pb-6 border-b border-gray-700">PCMB preparation for State Board & Entrance Exams.</p>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-300"><i class="fas fa-check text-accent"></i> Physics, Chem, Math, Bio</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300"><i class="fas fa-check text-accent"></i> JEE/NEET Foundation</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300"><i class="fas fa-check text-accent"></i> Practical Theory Guidance</li>
+                    </ul>
+                    <a href="#contact" class="block w-full text-center bg-primary text-white hover:bg-secondary py-3 rounded-xl font-semibold transition-colors">Enroll Now</a>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-lg hover-lift reveal relative overflow-hidden" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center text-accent text-2xl mb-6">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-dark mb-2">11th & 12th Commerce</h4>
+                    <p class="text-gray-500 text-sm mb-6 pb-6 border-b border-gray-100">Expert guidance for Accounts and theoretical subjects.</p>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3 text-sm text-gray-600"><i class="fas fa-check text-secondary"></i> Accounts, Eco, OCM, SP</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600"><i class="fas fa-check text-secondary"></i> CA Foundation Basics</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-600"><i class="fas fa-check text-secondary"></i> Score Booster Series</li>
+                    </ul>
+                    <a href="#contact" class="block w-full text-center bg-blue-50 text-secondary hover:bg-secondary hover:text-white py-3 rounded-xl font-semibold transition-colors">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results / Success Stories -->
+    <section id="results" class="py-20 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-sm font-bold text-secondary uppercase tracking-wider mb-2">Our Pride</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark mb-4">Student Achievements</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Topper 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-lift reveal">
+                    <img src="public/assets/topper-1.jpg" alt="Student Topper" class="w-full h-48 object-cover">
+                    <div class="p-6 text-center">
+                        <div class="inline-block bg-accent text-white px-3 py-1 rounded-full text-xs font-bold mb-3">10th Board Topper</div>
+                        <h4 class="text-xl font-bold text-dark">Rahul Sharma</h4>
+                        <p class="text-3xl font-black text-primary my-2">96.40%</p>
+                        <p class="text-sm text-gray-500">"DK Classes helped me clear all my concepts."</p>
+                    </div>
+                </div>
+
+                <!-- Topper 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-lift reveal" style="transition-delay: 100ms;">
+                    <img src="public/assets/topper-2.jpg" alt="Student Topper" class="w-full h-48 object-cover">
+                    <div class="p-6 text-center">
+                        <div class="inline-block bg-secondary text-white px-3 py-1 rounded-full text-xs font-bold mb-3">12th Science Topper</div>
+                        <h4 class="text-xl font-bold text-dark">Priya Patel</h4>
+                        <p class="text-3xl font-black text-primary my-2">94.80%</p>
+                        <p class="text-sm text-gray-500">"The test series was a game changer for me."</p>
+                    </div>
+                </div>
+
+                <!-- Topper 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-lift reveal" style="transition-delay: 200ms;">
+                    <img src="public/assets/female-student.jpg" alt="Student Topper" class="w-full h-48 object-cover" style="object-position: top;">
+                    <div class="p-6 text-center">
+                        <div class="inline-block bg-purple-500 text-white px-3 py-1 rounded-full text-xs font-bold mb-3">12th Commerce Topper</div>
+                        <h4 class="text-xl font-bold text-dark">Sneha Desai</h4>
+                        <p class="text-3xl font-black text-primary my-2">95.20%</p>
+                        <p class="text-sm text-gray-500">"Best faculty for Accounts and Economics."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section id="faculty" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-sm font-bold text-secondary uppercase tracking-wider mb-2">Our Mentors</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark mb-4">Meet Our Expert Faculty</h3>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Faculty 1 -->
+                <div class="group text-center reveal">
+                    <div class="relative w-48 h-48 mx-auto mb-4 overflow-hidden rounded-full border-4 border-light shadow-lg">
+                        <img src="public/assets/faculty-1.jpg" alt="Teacher" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="text-xl font-bold text-dark">Mr. D.K. Sir</h4>
+                    <p class="text-secondary font-medium text-sm">Mathematics Expert</p>
+                    <p class="text-gray-500 text-xs mt-2">15+ Years Experience</p>
+                </div>
+
+                <!-- Faculty 2 -->
+                <div class="group text-center reveal" style="transition-delay: 100ms;">
+                    <div class="relative w-48 h-48 mx-auto mb-4 overflow-hidden rounded-full border-4 border-light shadow-lg">
+                        <img src="public/assets/faculty-2.jpg" alt="Teacher" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <h4 class="text-xl font-bold text-dark">Mrs. Anjali</h4>
+                    <p class="text-secondary font-medium text-sm">Science & Biology</p>
+                    <p class="text-gray-500 text-xs mt-2">10+ Years Experience</p>
+                </div>
+                
+                <!-- Faculty 3 -->
+                <div class="group text-center reveal" style="transition-delay: 200ms;">
+                    <div class="relative w-48 h-48 mx-auto mb-4 overflow-hidden rounded-full border-4 border-light shadow-lg bg-gray-200 flex items-center justify-center">
+                        <i class="fas fa-user-tie text-6xl text-gray-400"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark">Mr. Rohan</h4>
+                    <p class="text-secondary font-medium text-sm">Physics & Chemistry</p>
+                    <p class="text-gray-500 text-xs mt-2">8+ Years Experience</p>
+                </div>
+
+                <!-- Faculty 4 -->
+                <div class="group text-center reveal" style="transition-delay: 300ms;">
+                    <div class="relative w-48 h-48 mx-auto mb-4 overflow-hidden rounded-full border-4 border-light shadow-lg bg-gray-200 flex items-center justify-center">
+                        <i class="fas fa-user-tie text-6xl text-gray-400"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-dark">Mr. Amit</h4>
+                    <p class="text-secondary font-medium text-sm">Commerce & Accounts</p>
+                    <p class="text-gray-500 text-xs mt-2">12+ Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="py-20 bg-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+                <div>
+                    <h2 class="text-sm font-bold text-accent uppercase tracking-wider mb-2">Campus</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold">Life at DK Classes</h3>
+                </div>
+                <a href="#contact" class="mt-4 md:mt-0 text-white border-b-2 border-secondary pb-1 hover:text-secondary transition-colors">Join Us Today</a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="col-span-2 row-span-2 rounded-2xl overflow-hidden reveal">
+                    <img src="public/assets/classroom.jpg" alt="Classroom" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="rounded-2xl overflow-hidden reveal" style="transition-delay: 100ms;">
+                    <img src="public/assets/gallery-1.jpg" alt="Students" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="rounded-2xl overflow-hidden reveal" style="transition-delay: 200ms;">
+                    <img src="public/assets/gallery-2.jpg" alt="Study" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="col-span-2 rounded-2xl overflow-hidden reveal" style="transition-delay: 300ms;">
+                    <img src="public/assets/group-study.jpg" alt="Group Study" class="w-full h-48 object-cover hover:scale-105 transition-transform duration-500" style="object-position: center 20%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-sm font-bold text-secondary uppercase tracking-wider mb-2">Reviews</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-dark mb-4">Check what our students say</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover-lift reveal">
+                    <div class="flex text-accent mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"I am glad that I enrolled with DK Classes. The teachers are very supportive and explain concepts very clearly. I scored 92% in my 10th boards."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-primary font-bold">S</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">Shruti M.</h5>
+                            <p class="text-xs text-gray-500">10th Std Student</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover-lift reveal" style="transition-delay: 100ms;">
+                    <div class="flex text-accent mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"The best coaching in New Sangavi for Science. The test series pattern is exactly like the board exams which removes the exam fear."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-accent font-bold">A</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">Aditya P.</h5>
+                            <p class="text-xs text-gray-500">12th Science</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover-lift reveal" style="transition-delay: 200ms;">
+                    <div class="flex text-accent mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Highly recommend for Commerce students. Amit sir's way of teaching accounts makes it so easy to understand and remember."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold">N</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">Neha K.</h5>
+                            <p class="text-xs text-gray-500">12th Commerce</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-3xl font-bold text-dark mb-4">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-4 reveal">
+                <!-- FAQ Item 1 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-dark flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition-colors">
+                        What are the batch timings?
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer bg-white px-6">
+                        <p class="py-4 text-gray-600 text-sm">We have multiple batches running from morning to evening. Morning batches are generally for 11th/12th, and evening batches for school section. Please contact us for specific subject timings.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-dark flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition-colors">
+                        Do you provide study materials?
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer bg-white px-6">
+                        <p class="py-4 text-gray-600 text-sm">Yes, comprehensive study materials, printed notes, and question banks are provided to all enrolled students.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-dark flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition-colors">
+                        How can I book a free demo class?
+                        <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer bg-white px-6">
+                        <p class="py-4 text-gray-600 text-sm">You can book a free demo class by filling out the contact form below or by calling/WhatsApping us directly at 7040998884.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="py-20 bg-light relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-2">
+                    <!-- Contact Info & Form -->
+                    <div class="p-10 lg:p-12">
+                        <h2 class="text-3xl font-bold text-dark mb-2">Get in Touch</h2>
+                        <p class="text-gray-500 mb-8">Fill out the form below and we'll get back to you shortly.</p>
+                        
+                        <form action="#" method="POST" class="space-y-6" onsubmit="event.preventDefault(); alert('Thank you! Your inquiry has been submitted successfully.'); this.reset();">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                    <input type="text" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="John Doe">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                    <input type="tel" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="+91 XXXXX XXXXX">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Course Interested In</label>
+                                <select class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all bg-white">
+                                    <option>8th - 10th Standard</option>
+                                    <option>11th - 12th Science</option>
+                                    <option>11th - 12th Commerce</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea rows="4" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all resize-none" placeholder="How can we help you?"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary hover:bg-secondary text-white py-4 rounded-xl font-bold text-lg transition-colors shadow-md">
+                                Submit Inquiry
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Details & Map -->
+                    <div class="bg-dark text-white p-10 lg:p-12 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-8">Contact Information</h3>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-lg mb-1">Our Location</h4>
+                                        <p class="text-gray-400 text-sm leading-relaxed">Gayatri Bhel And Prabhat Vachanalay, Near, opposite to Sairaj Residency, New Sangavi, Pune, Pimpri-Chinchwad, Maharashtra 411061</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-lg mb-1">Call Us</h4>
+                                        <a href="tel:7040998884" class="text-gray-400 text-sm hover:text-white transition-colors">+91 7040998884</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-lg mb-1">Email Us</h4>
+                                        <a href="mailto:info@dkclasses.com" class="text-gray-400 text-sm hover:text-white transition-colors">info@dkclasses.com</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Map Placeholder -->
+                        <div class="mt-10 rounded-xl overflow-hidden h-48 bg-gray-800 relative">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.2613173278896!2d73.811881!3d18.58321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b8eb30000001%3A0x1234567890abcdef!2sNew%20Sangavi%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0f172a] text-white pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div>
+                    <a href="#" class="text-2xl font-bold text-white flex items-center gap-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <span>DK <span class="text-secondary">Classes</span></span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Empowering students with quality education and expert mentorship in New Sangavi, Pune.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-secondary transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-secondary transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-secondary transition-colors"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors text-sm">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors text-sm">About Us</a></li>
+                        <li><a href="#courses" class="text-gray-400 hover:text-white transition-colors text-sm">Courses</a></li>
+                        <li><a href="#faculty" class="text-gray-400 hover:text-white transition-colors text-sm">Faculty</a></li>
+                        <li><a href="#gallery" class="text-gray-400 hover:text-white transition-colors text-sm">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Courses -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Our Courses</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">8th to 10th Standard (SSC)</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">11th & 12th Science</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">11th & 12th Commerce</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">JEE / NEET Foundation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Policies -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm text-center md:text-left mb-4 md:mb-0">
+                    &copy; 2023 DK Coaching Classes. All rights reserved.
+                </p>
+                <p class="text-gray-500 text-sm">
+                    Designed with <i class="fas fa-heart text-red-500 mx-1"></i> for Students
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917040998884?text=Hello%20DK%20Coaching%20Classes,%20I%20want%20to%20inquire%20about%20your%20courses." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Sticky Navbar
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('nav-scrolled');
+                navbar.classList.remove('py-4');
+                navbar.classList.add('py-2');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+                navbar.classList.add('py-4');
+                navbar.classList.remove('py-2');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('open');
+            const icon = mobileBtn.querySelector('i');
+            if(mobileMenu.classList.contains('open')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('open');
+                const icon = mobileBtn.querySelector('i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+
+        // Scroll Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal(); // Trigger on load
+
+        // Animated Counters
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200; // The lower the slower
+
+        const runCounter = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 10);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                
+                // Only run if element is visible
+                const rect = counter.getBoundingClientRect();
+                if(rect.top < window.innerHeight && counter.innerText == '0') {
+                    updateCount();
+                }
+            });
+        };
+        window.addEventListener('scroll', runCounter);
+        runCounter();
+
+        // FAQ Accordion
+        const faqBtns = document.querySelectorAll('.faq-btn');
+        faqBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const answer = btn.nextElementSibling;
+                const icon = btn.querySelector('i');
+                
+                // Close all others
+                faqBtns.forEach(otherBtn => {
+                    if (otherBtn !== btn) {
+                        otherBtn.nextElementSibling.style.maxHeight = null;
+                        otherBtn.querySelector('i').style.transform = 'rotate(0deg)';
+                    }
+                });
+
+                // Toggle current
+                if (answer.style.maxHeight) {
+                    answer.style.maxHeight = null;
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    answer.style.maxHeight = answer.scrollHeight + "px";
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
